@@ -1,0 +1,20 @@
+# 接口自动化测试框架依赖包
+
+# HTTP请求库
+requests==2.31.0
+
+# 测试框架
+pytest==7.4.0
+pytest-html==3.2.0
+pytest-xdist==3.3.1
+
+# 数据处理
+pandas==2.1.0
+pyyaml==6.0.1
+
+# 报告生成
+allure-pytest==2.13.2
+allure-python-commons==2.13.2
+
+# 其他工具
+python-dotenv==1.0.0

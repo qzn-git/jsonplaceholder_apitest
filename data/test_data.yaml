@@ -1,0 +1,17 @@
+# 测试数据
+
+# 用户相关测试数据
+user_data:
+  create_user:
+    valid:
+      name: "测试用户"
+      email: "test@example.com"
+      password: "123456"
+    invalid:
+      name: ""
+      email: "invalid-email"
+      password: "123"
+  update_user:
+    valid:
+      name: "更新后的测试用户"
+      email: "updated@example.com"

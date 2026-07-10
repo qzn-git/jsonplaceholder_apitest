@@ -1,0 +1,6 @@
+2026-04-20 18:13:26,688 - api_test - INFO - 发送GET请求到: http://dev-api.example.com/users
+2026-04-20 18:13:26,689 - api_test - INFO - 请求参数: {'params': {'page': 1, 'page_size': 10}}
+2026-04-20 18:13:37,873 - api_test - ERROR - 请求失败: HTTPConnectionPool(host='dev-api.example.com', port=80): Max retries exceeded with url: /users?page=1&page_size=10 (Caused by NameResolutionError("HTTPConnection(host='dev-api.example.com', port=80): Failed to resolve 'dev-api.example.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-20 18:13:37,874 - api_test - INFO - 发送POST请求到: http://dev-api.example.com/users
+2026-04-20 18:13:37,877 - api_test - INFO - 请求参数: {'data': None, 'json': {'name': '测试用户', 'email': 'test@example.com', 'password': '123456'}}
+2026-04-20 18:13:39,029 - api_test - ERROR - 请求失败: HTTPConnectionPool(host='dev-api.example.com', port=80): Max retries exceeded with url: /users (Caused by NameResolutionError("HTTPConnection(host='dev-api.example.com', port=80): Failed to resolve 'dev-api.example.com' ([Errno 11001] getaddrinfo failed)"))

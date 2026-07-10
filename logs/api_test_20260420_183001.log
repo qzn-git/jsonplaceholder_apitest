@@ -1,0 +1,2 @@
+2026-04-20 18:30:01,307 - api_test - INFO - 发送GET请求到: http://dev-api.example.com/users
+2026-04-20 18:30:01,308 - api_test - INFO - 请求参数: {'params': {'page': 1, 'page_size': 10}}

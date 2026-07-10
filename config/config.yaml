@@ -1,0 +1,19 @@
+# 测试环境配置
+
+# 环境配置
+environments:
+  dev:
+    base_url: "https://jsonplaceholder.typicode.com"
+    timeout: 30
+  test:
+    base_url: "https://jsonplaceholder.typicode.com"
+    timeout: 30
+  prod:
+    base_url: "https://jsonplaceholder.typicode.com"
+    timeout: 30
+
+# 测试配置
+test:
+  retry_count: 3
+  retry_interval: 2
+  log_level: "INFO"
